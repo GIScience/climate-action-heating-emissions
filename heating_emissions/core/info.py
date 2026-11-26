@@ -36,6 +36,7 @@ def get_info() -> PluginInfo:
         concerns=set(),
         teaser=N_('Estimate carbon dioxide emissions from residential heating in Germany.'),
         demo_input_parameters=ComputeInput(temporal_emission_year=None),
+        sources_library='resources/literature.bib',
         computation_shelf_life=timedelta(weeks=52),
         aoi_constraints=aoi_constraints,
     )

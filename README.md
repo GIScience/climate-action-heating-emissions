@@ -10,7 +10,7 @@ This estimate is simulated based on the [demand_ninja](https://doi.org/10.1038/s
 The code for this function can be found [here](heating_emissions/components/temporal_downscale).
 
 ## Data sources
-Data sources are documented in our [methodology](resources/methodology.md?ref_type=heads#data-sources).
+Data sources are documented in our [methodology](resources/locales/en/methodology.md).
 
 ## Future roadmap
 ### Ongoing

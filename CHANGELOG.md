@@ -11,6 +11,10 @@ and this project mostly adheres to [Semantic Versioning](https://semver.org/spec
 
 - Reduce AOI size limit to 1000 km² ([#93](https://gitlab.heigit.org/climate-action/plugins/heating-emissions/-/work_items/93))
 
+### Fixed
+
+- Fix some bugs based on feedback from Lemonade test ([#97](https://gitlab.heigit.org/climate-action/plugins/heating-emissions/-/work_items/97)), ([#98](https://gitlab.heigit.org/climate-action/plugins/heating-emissions/-/work_items/98)), ([#99](https://gitlab.heigit.org/climate-action/plugins/heating-emissions/-/work_items/99))
+
 ## [3.1.1](https://gitlab.heigit.org/climate-action/plugins/heating-emissions/-/releases/3.1.1) - 2026-10-21
 
 ### Added

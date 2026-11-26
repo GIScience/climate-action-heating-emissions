@@ -18,8 +18,12 @@ Emission estimates are the product of total living space, average energy consump
 
 ## Data sources
 
+**Please note that all linked pages in this tab are available in German only.**
+
 ### Spatial data
-Gridded data from the German 2022 census can be downloaded [here](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html#sprg1403932). We use the four following datasets:
+Gridded data from the German 2022 census can be downloaded [here](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html#sprg1403932).
+
+We use the four following datasets:
 
 1. Population counts ("Bevölkerungszahlen in Gitterzellen")
 2. Living space per capita ("Durchschnittliche Wohnfläche je Bewohner in Gitterzellen")
@@ -111,8 +115,5 @@ The same problem emerges in the estimation of the average emission factor in eac
 
 Moreover, we do not account for potential correlations between the age of the buildings and their energy carrier. Older buildings are more likely to have dirty energy carriers, such as oil heaters, while newer buildings are more likely to have heat pumps. Ignoring the potential correlations results in an underestimation of emissions.
 
-## References
+For a more detailed description of the methodology and data sources behind the tool, as well as on the validation of the results and application of the tool for municipal heating planning, see the sources tab.
 
-For a more detailed description of the methodology and data sources behind the tool, as well as on the validation of the results and application of the tool for municipal heating planning, see:
-
-* Kong G., Ulrich V., Knoblauch S., Martin M., Schott M., von Elverfeldt K., Zipf A., Block S. 2027. Residential heating emissions tool in the Climate Action Navigator: High-resolution estimation based on open data. Computers, Environment and Urban Systems, 131, https://doi.org/10.1016/j.compenvurbsys.2026.102525.

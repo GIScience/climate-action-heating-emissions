@@ -30,10 +30,13 @@ durchschnittlichem Emissionsfaktor.
 
 ## Datenquellen
 
+
 ### Räumliche Daten
 Rasterdaten des deutschen Zensus 2022 können
 [hier](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Zensus2022/_inhalt.html#sprg1403932)
-heruntergeladen werden. Wir verwenden die folgenden vier Datensätze:
+heruntergeladen werden.
+
+Wir verwenden die folgenden vier Datensätze:
 
 1. Bevölkerung ("Bevölkerungszahlen in Gitterzellen")
 2. Wohnfläche pro Kopf ("Durchschnittliche Wohnfläche je Bewohner in Gitterzellen")
@@ -188,11 +191,6 @@ Zudem berücksichtigen wir keine möglichen Zusammenhänge zwischen dem Alter de
 Gebäude verfügen eher über klimaschädliche Energiequellen wie Ölheizungen, während neuere Gebäude eher mit Wärmepumpen
 ausgestattet sind. Die Nichtbeachtung dieser möglichen Zusammenhänge führt zu einer Unterschätzung der Emissionen.
 
-## Literatur
-
 Eine ausführlichere Beschreibung der Methodik und der Datenquellen des Tools sowie Informationen zur Validierung der
-Ergebnisse und zur Anwendung des Tools in der kommunalen Wärmeplanung finden Sie hier:
+Ergebnisse und zur Anwendung des Tools in der kommunalen Wärmeplanung finden Sie im Tab "Quellen".
 
-* Kong G., Ulrich V., Knoblauch S., Martin M., Schott M., von Elverfeldt K., Zipf A., Block S. 2027. Residential heating
-  emissions tool in the Climate Action Navigator: High-resolution estimation based on open data. Computers, Environment
-  and Urban Systems, 131, https://doi.org/10.1016/j.compenvurbsys.2026.102525.

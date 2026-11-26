@@ -3,14 +3,14 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-21 13:40+0200\n"
+"POT-Creation-Date: 2026-11-26 13:09+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Translate Toolkit 3.20.0\n"
+"X-Generator: Translate Toolkit 3.20.1\n"
 
 #: resources/locales/en/methodology.md:1
 msgid "How much carbon dioxide do we emit when heating our homes? This depends on three main factors:"
@@ -71,240 +71,248 @@ msgid "Data sources"
 msgstr ""
 
 #: resources/locales/en/methodology.md:21
+msgid "**Please note that all linked pages in this tab are available in German only.**"
+msgstr ""
+
+#: resources/locales/en/methodology.md:23
 msgid "Spatial data"
 msgstr ""
 
-#: resources/locales/en/methodology.md:22
-msgid "Gridded data from the German 2022 census can be downloaded [here]{1}. We use the four following datasets:"
-msgstr ""
-
 #: resources/locales/en/methodology.md:24
-msgid "Population counts (\"Bevölkerungszahlen in Gitterzellen\")"
-msgstr ""
-
-#: resources/locales/en/methodology.md:25
-msgid "Living space per capita (\"Durchschnittliche Wohnfläche je Bewohner in Gitterzellen\")"
+msgid "Gridded data from the German 2022 census can be downloaded [here]{1}."
 msgstr ""
 
 #: resources/locales/en/methodology.md:26
+msgid "We use the four following datasets:"
+msgstr ""
+
+#: resources/locales/en/methodology.md:28
+msgid "Population counts (\"Bevölkerungszahlen in Gitterzellen\")"
+msgstr ""
+
+#: resources/locales/en/methodology.md:29
+msgid "Living space per capita (\"Durchschnittliche Wohnfläche je Bewohner in Gitterzellen\")"
+msgstr ""
+
+#: resources/locales/en/methodology.md:30
 msgid "Building year of construction (\"Gebäude nach Baujahr in Mikrozensus-Klassen in Gitterzellen\")"
 msgstr ""
 
-#: resources/locales/en/methodology.md:27
+#: resources/locales/en/methodology.md:31
 msgid ""
 "Heating energy carriers in residential buildings (\"Gebäude mit Wohnraum nach Energieträger der Heizung in "
 "Gitterzellen\")"
 msgstr ""
 
-#: resources/locales/en/methodology.md:29
+#: resources/locales/en/methodology.md:33
 msgid "Energy consumption"
 msgstr ""
 
-#: resources/locales/en/methodology.md:30
+#: resources/locales/en/methodology.md:34
 msgid ""
 "We use energy consumption values for buildings of different age classes from [co2online]{1}, which are based on "
 "measurements from over 300 thousand buildings across Germany, and are adjusted by temperature differences."
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "Age class"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "Energy consumption (kWh/m²)"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "Building standard"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "Before 1919"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
-msgctxt "resources/locales/en/methodology.md:32"
+#: resources/locales/en/methodology.md:36
+msgctxt "resources/locales/en/methodology.md:36"
 msgid "134.6"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "1919 to 1948"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "1949 to 1978"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "135.7"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "1979 to 1990"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "126.2"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "WSchVO 1"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "1991 to 2000"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "93.3"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "WSchVO 3"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "2001 to 2010"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "78.5"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "EnEV 2002"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "2011 to 2019"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
-msgctxt "resources/locales/en/methodology.md:32"
+#: resources/locales/en/methodology.md:36
+msgctxt "resources/locales/en/methodology.md:36"
 msgid "74.1"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
-msgctxt "resources/locales/en/methodology.md:32"
+#: resources/locales/en/methodology.md:36
+msgctxt "resources/locales/en/methodology.md:36"
 msgid "EnEV 2007*"
 msgstr ""
 
-#: resources/locales/en/methodology.md:32
+#: resources/locales/en/methodology.md:36
 msgid "Since 2019"
 msgstr ""
 
-#: resources/locales/en/methodology.md:44
+#: resources/locales/en/methodology.md:48
 msgid "Emission factors"
 msgstr ""
 
-#: resources/locales/en/methodology.md:45
+#: resources/locales/en/methodology.md:49
 msgid ""
 "We use emission factors from the ProBas database of Germany's Federal Environment Agency. We use two distinct sets of "
 "emission factors to estimate direct and life cycle emissions."
 msgstr ""
 
-#: resources/locales/en/methodology.md:47
+#: resources/locales/en/methodology.md:51
 msgid ""
 "**Direct emissions** are based on emission factors for \"unit processes\", meaning that they include emissions related "
 "to burning fuels for heat, but do not include other upstream and downstream emissions in the lifecycle of the fuels."
 msgstr ""
 
-#: resources/locales/en/methodology.md:49
+#: resources/locales/en/methodology.md:53
 msgid "We use carbon dioxide emission factors from the ProBas database for [gas]{1}, [oil]{2}, and [coal]{3}."
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Energy carrier"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
+#: resources/locales/en/methodology.md:55
 msgid "Emission factor (kg of CO₂/kWh)"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Source / Notes"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Gas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "0.20029"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Oil"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
+#: resources/locales/en/methodology.md:55
 msgid "0.26793"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Coal"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
+#: resources/locales/en/methodology.md:55
 msgid "0.33661"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Wood pellets"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
+#: resources/locales/en/methodology.md:55
 msgid "0.34000"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Note 1"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Biomass/Biogas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "District heating"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "0.00000"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Note 2"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Electricity"
 msgstr ""
 
-#: resources/locales/en/methodology.md:51
-msgctxt "resources/locales/en/methodology.md:51"
+#: resources/locales/en/methodology.md:55
+msgctxt "resources/locales/en/methodology.md:55"
 msgid "Solar/Geothermal/Environmental Heat"
 msgstr ""
 
-#: resources/locales/en/methodology.md:62
+#: resources/locales/en/methodology.md:66
 msgid ""
 "**Note 1**: direct emissions do not include the full lifecycle of the energy carriers. That is, we estimate the CO₂ "
 "released while burning biomass without considering that those carbon atoms were only recently captured through "
@@ -312,33 +320,33 @@ msgid ""
 "respectively."
 msgstr ""
 
-#: resources/locales/en/methodology.md:64
+#: resources/locales/en/methodology.md:68
 msgid ""
 "**Note 2**: No CO₂ is emitted directly from heating buildings with electricity, heat pumps, and district heating, so "
 "these emission factors are 0. Heating such buildings can nonetheless generate emissions elsewhere (for example, at "
 "power or district heating plants), which are captured by the life-cycle emission estimates."
 msgstr ""
 
-#: resources/locales/en/methodology.md:66
+#: resources/locales/en/methodology.md:70
 msgid ""
 "**Note 3**: For buildings with unknown energy carrier, we use the average emission factor across the 8 categories "
 "above, weighting by the number of buildings with each carrier across all of Germany."
 msgstr ""
 
-#: resources/locales/en/methodology.md:69
+#: resources/locales/en/methodology.md:73
 msgid ""
 "**Life cycle emissions** additionally include upstream and downstream emissions (e.g., energy production, processing, "
 "and distribution), and thus are based on Life Cycle Inventory emission factors from ProBas."
 msgstr ""
 
-#: resources/locales/en/methodology.md:71
+#: resources/locales/en/methodology.md:75
 msgid ""
 "In contrast to direct emissions, which include only carbon dioxide, life cycle emissions include other greenhouse gases "
 "and are thus reported in units of CO₂-equivalents by multiplying the emissions of different gases by their respective "
 "global warming potential (GWP) over 100 years (ProBas uses GWP values from the IPCC AR5 report)."
 msgstr ""
 
-#: resources/locales/en/methodology.md:73
+#: resources/locales/en/methodology.md:77
 msgid ""
 "We use GHG (carbon dioxide equivalents) emission factors from the ProBas database. For [gas]{1} and [oil]{2} we assume "
 "buildings use condensing boilers. For [coal]{3} we assume lignite briquettes. For [wood]{4} we assume wood pieces are "
@@ -348,129 +356,129 @@ msgid ""
 "heat pumps powered with the average German electricity mix in 2020."
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Energy carrier"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "Emission factor (kg of CO₂-eq./kWh)"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Source / Notes"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Gas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "0.232"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Oil"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "0.318"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Coal"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "0.646"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Wood pellets"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "0.017"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Biomass/Biogas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "Note 4"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "District heating"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "0.154"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Electricity"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "0.417"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "Solar/Geothermal/Environmental Heat"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
+#: resources/locales/en/methodology.md:79
 msgid "0.130"
 msgstr ""
 
-#: resources/locales/en/methodology.md:75
-msgctxt "resources/locales/en/methodology.md:75"
+#: resources/locales/en/methodology.md:79
+msgctxt "resources/locales/en/methodology.md:79"
 msgid "ProBas"
 msgstr ""
 
-#: resources/locales/en/methodology.md:86
+#: resources/locales/en/methodology.md:90
 msgid ""
 "**Note 4**: The Biomass/Biogas category includes different biogenic fuels for which ProBas does not provide emission "
 "factors. We thus use the same emission factor as for wood. This assumption is unlikely to have a large effect on the "
@@ -478,53 +486,53 @@ msgid ""
 "energy carrier."
 msgstr ""
 
-#: resources/locales/en/methodology.md:88
+#: resources/locales/en/methodology.md:92
 msgid "Source of German average reference values"
 msgstr ""
 
-#: resources/locales/en/methodology.md:89
+#: resources/locales/en/methodology.md:93
 msgid ""
 "Weather-adjusted space heating energy consumption per square meter in residential buildings (127.1 kWh/m² per year): "
 "[co2online]{1}"
 msgstr ""
 
-#: resources/locales/en/methodology.md:90
+#: resources/locales/en/methodology.md:94
 msgid "Living space per capita (46.3 square meters): [2022 German Census]{1}"
 msgstr ""
 
-#: resources/locales/en/methodology.md:91
+#: resources/locales/en/methodology.md:95
 msgid ""
 "Life-cycle emission factor (0.238 kg of CO₂ per kWh of heating energy used): calculated based on the proportion of "
 "buildings with different energy carriers across the entire country."
 msgstr ""
 
-#: resources/locales/en/methodology.md:92
+#: resources/locales/en/methodology.md:96
 msgid ""
 "Life-cycle GHG emissions per person (1.59 tonnes per year): population-weighted mean of per capita emissions across all "
 "grid cells in Germany."
 msgstr ""
 
-#: resources/locales/en/methodology.md:93
+#: resources/locales/en/methodology.md:97
 msgid ""
 "Direct emission factor (0.194 kg of CO₂ per kWh of heating energy used): calculated based on the proportion of "
 "buildings with different energy carriers across the entire country."
 msgstr ""
 
-#: resources/locales/en/methodology.md:94
+#: resources/locales/en/methodology.md:98
 msgid ""
 "Direct CO₂ emissions per person (1.27 tonnes per year): population-weighted mean of per capita emissions across all "
 "grid cells in Germany."
 msgstr ""
 
-#: resources/locales/en/methodology.md:96
+#: resources/locales/en/methodology.md:100
 msgid "Uncertainty"
 msgstr ""
 
-#: resources/locales/en/methodology.md:98
+#: resources/locales/en/methodology.md:102
 msgid "Uncertainty of the input data"
 msgstr ""
 
-#: resources/locales/en/methodology.md:100
+#: resources/locales/en/methodology.md:104
 msgid ""
 "Spatial data from the German 2022 census: to protect data privacy, the census uses the cell-key method to introduce "
 "random noise into the building counts at each grid cell. This means the average heating energy consumption rates and "
@@ -532,19 +540,19 @@ msgid ""
 "magnitude of this uncertainty is, by design, impossible to quantify."
 msgstr ""
 
-#: resources/locales/en/methodology.md:101
+#: resources/locales/en/methodology.md:105
 msgid "Area-specific energy consumptions from co2online: 9 % uncertainty ([co2online, UBA, 2019]{1})"
 msgstr ""
 
-#: resources/locales/en/methodology.md:102
+#: resources/locales/en/methodology.md:106
 msgid "Emission factors from the German Environment Agency: not given"
 msgstr ""
 
-#: resources/locales/en/methodology.md:104
+#: resources/locales/en/methodology.md:108
 msgid "Uncertainty from weighting by building count instead of heated area"
 msgstr ""
 
-#: resources/locales/en/methodology.md:106
+#: resources/locales/en/methodology.md:110
 msgid ""
 "To estimate the average area-specific energy consumption in each grid cell, we weight empirical heating energy "
 "consumption values for each building age class by the fraction of buildings in each age class, based on census data. "
@@ -552,7 +560,7 @@ msgid ""
 "areas. Therefore, our calculations assumes that all buildings have the same heated area."
 msgstr ""
 
-#: resources/locales/en/methodology.md:108
+#: resources/locales/en/methodology.md:112
 msgid ""
 "This assumption introduces uncertainty because buildings of different ages can differ in size. Imagine a grid cell with "
 "three buildings: one older building of 1,000 m² and two newer buildings of 150 m² each. Since our method only accounts "
@@ -563,32 +571,21 @@ msgid ""
 "little weight in the calculation."
 msgstr ""
 
-#: resources/locales/en/methodology.md:110
+#: resources/locales/en/methodology.md:114
 msgid ""
 "The same problem emerges in the estimation of the average emission factor in each grid cell, which is based on the "
 "number of buildings with different energy carriers."
 msgstr ""
 
-#: resources/locales/en/methodology.md:112
+#: resources/locales/en/methodology.md:116
 msgid ""
 "Moreover, we do not account for potential correlations between the age of the buildings and their energy carrier. Older "
 "buildings are more likely to have dirty energy carriers, such as oil heaters, while newer buildings are more likely to "
 "have heat pumps. Ignoring the potential correlations results in an underestimation of emissions."
 msgstr ""
 
-#: resources/locales/en/methodology.md:114
-msgid "References"
-msgstr ""
-
-#: resources/locales/en/methodology.md:116
-msgid ""
-"For a more detailed description of the methodology and data sources behind the tool, as well as on the validation of "
-"the results and application of the tool for municipal heating planning, see:"
-msgstr ""
-
 #: resources/locales/en/methodology.md:118
 msgid ""
-"Kong G., Ulrich V., Knoblauch S., Martin M., Schott M., von Elverfeldt K., Zipf A., Block S. 2027. Residential heating "
-"emissions tool in the Climate Action Navigator: High-resolution estimation based on open data. Computers, Environment "
-"and Urban Systems, 131, https://doi.org/10.1016/j.compenvurbsys.2026.102525."
+"For a more detailed description of the methodology and data sources behind the tool, as well as on the validation of "
+"the results and application of the tool for municipal heating planning, see the sources tab."
 msgstr ""
