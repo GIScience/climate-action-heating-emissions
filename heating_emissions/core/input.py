@@ -15,7 +15,11 @@ class ComputeInput(BaseModel):
         Optional[bool],
         Field(
             title=N_('Include direct emission estimates'),
-            description=N_('Select if you want estimates of scope 1 carbon dioxide emitted directly from buildings.'),
+            description=N_(
+                'By default, the tool estimates life cycle emissions (including upstream and downstream '
+                'emissions in the life cycle of the fuels). Select if you additionally want estimates of '
+                'scope 1 carbon dioxide emitted directly from buildings.'
+            ),
             default=False,
             json_schema_extra={'x-mark-important': True},
         ),

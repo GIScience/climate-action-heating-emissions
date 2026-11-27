@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: heating_emissions VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-10-20 10:14+0200\n"
+"POT-Creation-Date: 2026-11-27 09:27+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -420,14 +420,16 @@ msgid "Include direct emission estimates"
 msgstr ""
 
 #: heating_emissions/core/input.py:18
-msgid "Select if you want estimates of scope 1 carbon dioxide emitted directly from buildings."
-msgstr ""
-
-#: heating_emissions/core/input.py:26
-msgid "Temporal Downscaling"
+msgid ""
+"By default, the tool estimates life cycle emissions (including upstream and downstream emissions in the life cycle of"
+" the fuels). Select if you additionally want estimates of scope 1 carbon dioxide emitted directly from buildings."
 msgstr ""
 
 #: heating_emissions/core/input.py:28
+msgid "Temporal Downscaling"
+msgstr ""
+
+#: heating_emissions/core/input.py:30
 msgid ""
 "Specify the year to be used for temporal flexible simulation of heating emissions. If `None` (the default) then do "
 "not apply temporal downscaling. The emissions are calculated based on simulated heating demand profiles derived from "
