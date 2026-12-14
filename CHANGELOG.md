@@ -10,6 +10,7 @@ and this project mostly adheres to [Semantic Versioning](https://semver.org/spec
 ### Changed
 
 - Reduce AOI size limit to 1000 km² ([#93](https://gitlab.heigit.org/climate-action/plugins/heating-emissions/-/work_items/93))
+- Update Climatoology to 7.6.0 to prevent warning about s3 user agent
 
 ### Fixed
 
