@@ -3,15 +3,16 @@ repos:
     rev: v5.0.0
     hooks:
       - id: check-added-large-files
+        args: [ --enforce-all ]
       - id: detect-private-key
       - id: trailing-whitespace
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.9.9
+    rev: v0.12.9
     hooks:
-      - id: ruff
+      - id: ruff-check
         args: [ --fix ]
       - id: ruff-format
   - repo: https://github.com/asottile/dead
     rev: v2.1.0
     hooks:
-      - id: dead
+    -   id: dead
