@@ -11,7 +11,7 @@ ARG POETRY_VIRTUALENVS_IN_PROJECT=true
 RUN --mount=type=cache,target=$HOME/.cache/pip \
     python3 -m venv $POETRY_HOME && \
     $POETRY_HOME/bin/pip install poetry==2.*
-ARG PATH="$POETRY_HOME/bin:$PATH"
+ENV PATH="$POETRY_HOME/bin:$PATH"
 
 # Workdir in build image and deployment image must be equal for poetry generated shebangs to work
 WORKDIR /home/plugin
@@ -32,7 +32,7 @@ RUN poetry run pybabel compile -d resources/locales; exit 0
 
 # Append the commit hash to the version, if it is given as a build arg
 ARG CI_COMMIT_SHORT_SHA
-RUN if [[ -n "${CI_COMMIT_SHORT_SHA}" ]]; then sed -E -i "s/^(version *= *\"[^+]*)\"/\\1+${CI_COMMIT_SHORT_SHA}\"/" pyproject.toml; fi;
+RUN if [ -n "${CI_COMMIT_SHORT_SHA}" ]; then sed -E -i "s/^(version *= *\"[^+]*)\"/\\1+${CI_COMMIT_SHORT_SHA}\"/" pyproject.toml; fi;
 
 # Install the project itself
 RUN poetry install --no-ansi --no-interaction --only-root
@@ -65,4 +65,3 @@ ENV PATH="$WD/.venv/bin:$PATH"
 
 ENTRYPOINT ["plugin"]
 CMD ["start"]
-

@@ -57,7 +57,7 @@ test_coverage_threshold:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
     - if: $CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"
   image:
-    name: python:3.13
+    name: ubuntu:26.04
   before_script:
     - apt-get update && apt-get install -y bc
   script:
@@ -97,44 +97,46 @@ optional_linting:
 
 build_staging:
   stage: build
-  tags: [ k8s ]
+  tags: [ buildah ]
   rules:
     - if: $CI_COMMIT_BRANCH == "main" && $CI_PIPELINE_SOURCE == "push"
-  image: docker.io/docker:cli
   before_script:
-    - echo ${CI_DOCKER_TOKEN} | docker --config ~/ca_config login ${REGISTRY_URL} -u ${CI_DOCKER_USER} --password-stdin
-    - docker --config ~/ca_config buildx create --use --name=kube --driver remote tcp://amd64-buildkit-service.ci-cd.svc:1234
+    - export REGISTRY_AUTH_FILE="$(mktemp -d)/auth.json"
+    - buildah login -u ${CI_DOCKER_USER} --password ${CI_DOCKER_TOKEN} ${REGISTRY_URL}
   script:
+    - echo $CI_COMMIT_SHORT_SHA
     - |
-      docker --config ~/ca_config \
-        buildx build \
-        --builder=kube \
+      buildah build \
+        --layers \
         --build-arg "CI_COMMIT_SHORT_SHA=${CI_COMMIT_SHORT_SHA}" \
-        --cache-from=type=registry,ref=${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:buildcache \
-        --cache-to=type=registry,ref=${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:buildcache,mode=max \
+        --cache-from ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}-buildcache \
+        --cache-to ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}-buildcache \
+        --platform linux/amd64 \
         --tag ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:devel \
         --tag ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:staging \
-        --push \
         .
+    - |
+      buildah push \
+        ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:devel \
+        ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:staging
 
 build_release:
   stage: build
-  tags: [ k8s ]
+  tags: [ buildah ]
   rules:
     - if: $CI_COMMIT_TAG
-  image: docker.io/docker:cli
   before_script:
-    - echo ${CI_DOCKER_TOKEN} | docker --config ~/ca_config login ${REGISTRY_URL} -u ${CI_DOCKER_USER} --password-stdin
-    - docker --config ~/ca_config buildx create --use --name=kube --driver remote tcp://amd64-buildkit-service.ci-cd.svc:1234
+    - export REGISTRY_AUTH_FILE="$(mktemp -d)/auth.json"
+    - buildah login -u ${CI_DOCKER_USER} --password ${CI_DOCKER_TOKEN} ${REGISTRY_URL}
   script:
     - |
-      docker --config ~/ca_config \
-        buildx build \
-        --builder=kube \
-        --platform=linux/amd64 \
+      buildah build \
+        --platform linux/amd64 \
         --tag ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:${CI_COMMIT_TAG} \
-        --push \
         .
+    - |
+      buildah push \
+        ${REGISTRY_URL}/${GROUP_NAME}/${CI_PROJECT_NAME}:${CI_COMMIT_TAG}
 
 deploy_staging:
   stage: deploy
@@ -147,8 +149,8 @@ deploy_staging:
   script:
     - |
       argocd app actions \
-        run ca-staging/${ARGOCD_STAGING_APPLICATION_NAME} \
+        run ${K8S_STAGING_NAMESPACE}/${ARGOCD_STAGING_APPLICATION_NAME} \
         restart --kind Deployment \
         --server ${ARGOCD_SERVER} \
         --auth-token ${ARGOCD_AUTH_TOKEN}\
-        --resource-name can-${CI_PROJECT_NAME}
+        --resource-name ${K8S_DEPLOYMENT_NAME}
